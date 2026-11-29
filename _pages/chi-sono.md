@@ -37,3 +37,7 @@ Ho lavorato nei settori **bancario**, **telecomunicazioni**, **pubblica amminist
 ## Un esempio concreto
 
 Nella pagina [Lavori](/lavori/) trovi **Job Tracker**, un'applicazione full stack Java/Angular su AWS che ho progettato e sviluppato: puoi [provarne la demo](https://mauriziogiacomelli.github.io/job-tracker-demo/) e leggere [come è stata realizzata](https://mauriziogiacomelli.github.io/job-tracker-demo/#/come-e-fatto), compresi i problemi risolti durante lo sviluppo.
+
+## Anche online
+
+Mi trovi anche su [FreelanceWWW](https://freelancewww.it/), dove i freelance si presentano e trovano nuovi clienti.
